@@ -1,1 +1,3 @@
-Welcome to the Ex4_OOP wiki!
+This project presents a “Pokemon game”. The program's structure is based on a weighted graph, a set of “Agents” that should be located on it so they could “catch” as many “Pokemons” as possible. The pokemons are located on the graph’s (directed) edges, therefore, the agent needs to take (aka walk) the proper edge to “grab” the pokemon. The goal of the program is to maximize the overall sum of weights of the “grabbed” pokemons (while not exceeding the maximum amount of server calls allowed in a second - 10 max).
+
+The game is being played on a “server”, and after the game ends (each game has a fixed time - commonly 30-120 seconds) the results are printed by the server as a json string below the “Game over”.
