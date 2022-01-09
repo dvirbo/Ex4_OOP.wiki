@@ -1,4 +1,4 @@
-This folder contains the..
+This folder contains the main program's operating system and algorithms.
 
 ## client
 The client has the following api (all json based):
